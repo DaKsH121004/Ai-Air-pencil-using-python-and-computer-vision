@@ -1,4 +1,4 @@
-# AI Air Pencil 🖌️
+# AI Air Pencil 🖌️ 
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10.35+-green.svg)](https://google.github.io/mediapipe/)
